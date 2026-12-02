@@ -1,0 +1,38 @@
+01. Target distribution  [1.3 EDA]  - Number of customers who churned vs stayed (class balance).
+02. Numeric features distributions  [1.4 EDA]  - Histograms of tenure, MonthlyCharges and TotalCharges.
+03. Categorical features  [1.4 EDA]  - Value counts of every categorical feature.
+04. Outlier detection  [1.4 EDA]  - Boxplots of the numeric features (IQR rule).
+05. Total charges by contract type  [1.5 EDA]  - TotalCharges distribution for each contract type.
+06. Feature correlation with churn  [1.5 EDA]  - Correlation of every encoded feature with Churn.
+07. Total vs monthly charges  [1.5 EDA]  - MonthlyCharges vs TotalCharges, colored by churn.
+08. Tenure distribution  [1.6 EDA]  - How long customers typically stay with the company.
+09. Churn rate by tenure month  [1.6 EDA]  - Churn rate for each tenure month.
+10. Charges by tenure cohort  [1.6 EDA]  - Monthly vs total charges, colored by tenure cohort.
+11. Churn count by tenure cohort  [1.6 EDA]  - Churned vs stayed customers in each tenure cohort.
+12. Churn rate by feature  [1.7 EDA]  - Churn rate for each category of every categorical feature.
+13. Numeric correlation heatmap  [1.7 EDA]  - Correlation between tenure, MonthlyCharges and TotalCharges.
+14. Churn rate by number of services / tenure cohort  [3.1 Feature Engineering]  - Churn rate vs NumServices (left) and tenure cohort (right) on the cleaned data.
+15. Choosing k: Elbow + Silhouette  [5.3 Clustering (K-Means)]  - Inertia (elbow) and silhouette score for k = 2..8.
+16. Confusion matrix (test set)  [6.1 Classification - Logistic Regression]  - Actual vs predicted churn / stay on the test set.
+17. ROC curve and odds ratios  [6.1 Classification - Logistic Regression]  - ROC curve (left); odds ratio per +1 SD of each feature (right).
+18. Feature importance  [6.1 Classification - Logistic Regression]  - Top 15 features by absolute coefficient.
+19. Actual vs predicted and residuals  [6.2 Regression - Linear Regression]  - Predicted vs actual MonthlyCharges (left); residuals (right).
+20. Residual distribution and effect on bill  [6.2 Regression - Linear Regression]  - Residual histogram (left); effect of each feature on the monthly bill in $ (right).
+21. Feature importance  [6.2 Regression - Linear Regression]  - Top 15 features by absolute coefficient.
+22. Clusters - PCA projection  [6.3 Clustering (K-Means)]  - Customers colored by K-Means cluster on the first 2 principal components.
+23. Clusters - tenure vs monthly charges  [6.3 Clustering (K-Means)]  - Clusters plotted on two original features.
+24. Churn rate per cluster  [6.3 Clustering (K-Means)]  - Churn rate of each K-Means segment.
+25. Comparison with a different k  [6.3 Clustering (K-Means)]  - PCA view, tenure vs charges view and churn rate per cluster for the alternative k.
+26. Effect of the decision threshold  [7.1 Sensitivity]  - Precision / Recall / F1 as the threshold changes (out-of-fold).
+27. Confusion matrices at 0.3 / 0.5 / 0.7  [7.1 Sensitivity]  - How the errors change at three thresholds.
+28. Class weight vs threshold, PR curve, cost curve  [7.1 Sensitivity]  - Threshold vs class weighting, precision-recall curve and business-cost curve.
+29. Gradient descent - learning rates  [7.2 Sensitivity]  - Loss curves for different learning rates (left); final loss vs learning rate (right).
+30. Batch vs mini-batch vs stochastic GD  [7.2 Sensitivity]  - Loss curves of the three gradient-descent variants (lr = 0.1).
+31. Train/test split ratio  [7.3 Sensitivity]  - Test F1 by split ratio (90/10, 80/20, 70/30), its variability and overfitting gap.
+32. Learning curve  [7.3 Sensitivity]  - Train vs validation score as the training set grows.
+33. Regularization strength and L1 vs L2  [7.4 Sensitivity]  - Validation curve over C (left); L1 vs L2 penalty (right).
+34. CV folds, class weight, K-Means stability  [7.4 Sensitivity]  - Effect of number of CV folds, class_weight balanced vs none, and K-Means stability vs k.
+35. Classification: effect of each feature on churn risk  [8. Final Summary]  - Change in average predicted churn risk (percentage points) when a feature goes up / down.
+36. Classification: effect of tenure and MonthlyCharges  [8. Final Summary]  - Predicted churn risk as tenure (left) and MonthlyCharges (right) change.
+37. Regression: effect of each feature on monthly bill  [8. Final Summary]  - Change in predicted monthly bill ($) when a feature is switched on.
+38. Clustering: customers moving to another cluster  [8. Final Summary]  - Share of customers who change K-Means cluster when a feature goes up / down.
